@@ -21,15 +21,5 @@ $ allxon-cli agent install --group-code X87FG1
 ## `uninstall`
 Uninstall Allxon Agent.
 
-**Example**
-```
-$ allxon-cli agent uninstall
-```
-
 ## `info`
 Get the current Allxon Agent status
-
-**Example**
-```
-$ allxon-cli agent info
-```
