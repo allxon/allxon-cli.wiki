@@ -13,4 +13,4 @@ allxon-cli version
 
 ℹ️ On Windows, you have to add installed path (`C:\Program Files\allxon-cli\bin`) to environment variable `PATH` manually, or run it in full path.
 
-Or you can installed manually from [release page]().
+Or you can installed manually from [release page](https://github.com/allxon/allxon-cli/releases).
