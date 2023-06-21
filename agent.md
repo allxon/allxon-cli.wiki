@@ -12,14 +12,24 @@ Install or update Allxon Agent.
 **Example**
 ```bash
 # default install
-$ allxon-cli agent install
+allxon-cli agent install
 
 # install and pair device through group code
-$ allxon-cli agent install --group-code X87FG1
+allxon-cli agent install --group-code X87FG1
 ```
 
 ## `uninstall`
 Uninstall Allxon Agent.
 
+**Example**
+```bash
+allxon-cli agent uninstall
+```
+
 ## `info`
 Get the current Allxon Agent status
+
+**Example**
+```bash
+allxon-cli agent info
+```
