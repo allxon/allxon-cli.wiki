@@ -9,8 +9,23 @@ Install or update Allxon Agent.
 
 `--group-code TEXT`: Pair the device through group code.
 
+**Example**
+```
+$ allxon-cli agent install
+```
+
 ## `uninstall`
 Uninstall Allxon Agent.
 
+**Example**
+```
+$ allxon-cli agent uninstall
+```
+
 ## `info`
 Get the current Allxon Agent status
+
+**Example**
+```
+$ allxon-cli agent info
+```
