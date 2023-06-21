@@ -4,7 +4,7 @@ Allxon CLI or `allxon-cli`, is a command-line interface to Allxon for use in you
 Visit the links on the right to see all subcommands.
 
 ## Installation
-Install Allxon Agent would include `allxon-cli` installed automatically, follow [link]() instruction to install agent.
+Install Allxon Agent would include `allxon-cli` installed automatically, follow [link](https://www.allxon.com/knowledge/install-allxon-agent-via-command-prompt) instruction to install agent.
 After that, your can following command to show current `allxon-cli` version.
 
 ```
