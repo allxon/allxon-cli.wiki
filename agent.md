@@ -10,8 +10,12 @@ Install or update Allxon Agent.
 `--group-code TEXT`: Pair the device through group code.
 
 **Example**
-```
+```bash
+# default install
 $ allxon-cli agent install
+
+# install and pair device through group code
+$ allxon-cli agent install --group-code X87FG1
 ```
 
 ## `uninstall`
