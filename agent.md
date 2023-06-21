@@ -1,7 +1,8 @@
 ## `install`
 Install or update Allxon Agent.
 
-### Options
+**Options**
+
 `--no-ui`: Not install Allxon Agent UI.
 
 `--group-code TEXT`: Pair the device through group code.
