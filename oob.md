@@ -3,6 +3,11 @@ Execute oob related Utilities.
 ## `scan`
 Scan com port.
 
+**Example**
+```bash
+allxon-cli oob scan
+```
+
 ## `heartbeat`
 Heartbeat function.
 
@@ -16,15 +21,17 @@ Send heartbeat signal.
 ### `disable`
 Disable heartbeat.
 
+**Example**
+```bash
+allxon-cli heartbeat --port ttyUSB0 ping
+```
+
 ## `link`
 Link to oob.
 
 - `-m,--manual TEXT`: Link oob manually.
 
-## `upgrade`
-Execute allxon-cli upgrade.
-
-## `log`
-Export Allxon system logs.
-
-- `-o,--output TEXT:DIR`: Output directory (required)
+**Example**
+```bash
+allxon-cli oob link
+```
