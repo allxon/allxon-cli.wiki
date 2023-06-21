@@ -1,0 +1,1 @@
+Execute allxon-cli upgrade.
