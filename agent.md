@@ -1,3 +1,5 @@
+Execute or update Allxon Agent Utilities.
+
 ## `install`
 Install or update Allxon Agent.
 
